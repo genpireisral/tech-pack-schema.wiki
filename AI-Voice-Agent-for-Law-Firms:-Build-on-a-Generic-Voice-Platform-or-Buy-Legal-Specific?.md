@@ -1,3 +1,5 @@
+# Structuring Tech Pack Data: A Machine Readable Spec Format for Apparel Production
+
 Most apparel specifications are written for human eyes and then handed to systems that cannot read them. A factory receives a PDF, a merchandiser retypes the measurements into a spreadsheet, and a sampling room prints the page and marks it up by hand. Every one of those handoffs is a place where a number quietly changes.
 
 This is a practical reference for anyone modelling, importing or validating apparel specification data, whether it lives in a database, a JSON payload, or a folder of files under version control.
@@ -8,7 +10,7 @@ A PDF stores a picture of the truth rather than the truth itself. Three problems
 
 Nothing can be validated. A sleeve length of 61 cm inside a size run that grades by 1.5 cm is either correct or a typo, and only a rule can tell you which. Nothing can be diffed either, so when revision four reaches the factory, nobody can state precisely what moved since revision three without reading both versions line by line. And nothing can be queried. A brand carrying 200 styles cannot answer a question as basic as which styles use a given trim supplier when the answer sits inside 200 separate files.
 
-A [[digital tech pack](https://www.genpire.com/what-is-a-tech-pack)](https://www.genpire.com/what-is-a-tech-pack) solves this by holding the specification in fields instead of in layout.
+A [digital tech pack](https://www.genpire.com/what-is-a-tech-pack) solves this by holding the specification in fields instead of in layout.
 
 ## The six objects worth modelling
 
@@ -60,10 +62,4 @@ That single habit removes an entire class of costly errors, because the producti
 
 ## Put it into practice
 
-If you are building this internally, start with points of measure and tolerances, since that is where rejected samples originate. If you would rather not maintain a schema, a garment specification platform such as [[Genpire](https://www.genpire.com/)](https://www.genpire.com/) generates factory ready tech packs with structured measurements, bills of material and construction notes already validated, so your team can ship specifications that machines and sewing floors both understand. Start with one style, send it to a factory, and compare the sample you get back with the last one. The difference shows up in the first round.
-
----
-
-**Meta Title:** Tech Pack Data Schema for Apparel Manufacturing
-
-**Meta Description:** A developer friendly guide to structuring tech pack data: styles, BOM, points of measure, tolerances, ISO stitch and seam codes, plus validation rules.
+If you are building this internally, start with points of measure and tolerances, since that is where rejected samples originate. If you would rather not maintain a schema, a garment specification platform such as [Genpire](https://www.genpire.com/) generates factory ready tech packs with structured measurements, bills of material and construction notes already validated, so your team can ship specifications that machines and sewing floors both understand. Start with one style, send it to a factory, and compare the sample you get back with the last one. The difference shows up in the first round.
